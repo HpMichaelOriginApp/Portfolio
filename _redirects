@@ -1,0 +1,4 @@
+# Pretty per-style send-links on Netlify:
+#   /for/ugc  ->  /for.html?s=ugc
+# The plain /for.html?s=<style> form always works too (and on GitHub Pages).
+/for/:style   /for.html?s=:style   301

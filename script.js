@@ -120,6 +120,18 @@ const MORE_WORK = [
     caption: "<b>Michael, Fraud Watch 360</b>: a launch short that drove 50+ sign-ups for a brand-new startup.",
   },
   {
+    videoUrl: "https://pub-ecf6d65a25964c34a5b0f7870ddc40db.r2.dev/Lumin_Root_Revive_40s_9x16_Michael_Adenuga.mp4",
+    category: "UGC",
+    vertical: true,
+    caption: "<b>Lumin Root Revive</b>: UGC product ad — 40s skincare spot, hook to CTA.",
+  },
+  {
+    videoUrl: "https://pub-ecf6d65a25964c34a5b0f7870ddc40db.r2.dev/Promofy_Seven_Mode_Face_Massager_1080x1920_Michael_Adenuga.mp4",
+    category: "UGC",
+    vertical: true,
+    caption: "<b>Promofy Face Massager</b>: UGC performance ad — 7-mode demo with benefit-driven narration.",
+  },
+  {
     videoUrl: "https://pub-ecf6d65a25964c34a5b0f7870ddc40db.r2.dev/Airbnb%20Blueprint%20-%209x16.mp4",
     category: "Short Form",
     vertical: true,

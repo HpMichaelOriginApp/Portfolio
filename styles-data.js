@@ -25,6 +25,8 @@ const STYLES = {
     h1: "UGC that sells without feeling like an ad.",
     sub: "Authentic, creator-style videos built to stop the scroll and convert, the kind of content that performs in both paid and organic.",
     items: [
+      "lumin-root-revive-40s-9x16-michael-adenuga",
+      "promofy-seven-mode-face-massager-1080x1920-michael-adenuga",
       "fraud-watch-360",
       "coconu-talking-head",
       "don-t-just-pay-and-leave",
@@ -94,6 +96,8 @@ const STYLES = {
     h1: "Ads edited to hold attention all the way to the CTA.",
     sub: "Product and brand promos built to sell, tight pacing, a clear offer, and a reason to buy.",
     items: [
+      "lumin-root-revive-40s-9x16-michael-adenuga",
+      "promofy-seven-mode-face-massager-1080x1920-michael-adenuga",
       "yt-9ao9ntwhqf8",
       "yt-btwvn0d1a3o",
       "yt-sfqe0msv3os",

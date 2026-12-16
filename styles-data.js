@@ -62,6 +62,7 @@ const STYLES = {
     ],
   },
 
+  /* HELD BACK until there's more footage. Uncomment to put this page live again.
   "tutorials": {
     title: "Tutorials & how-to",
     eyebrow: "Tutorials & how-to",
@@ -73,6 +74,7 @@ const STYLES = {
       "realtor-tip",
     ],
   },
+  */
 
   "storytelling": {
     title: "Storytelling content",
@@ -102,6 +104,7 @@ const STYLES = {
     ],
   },
 
+  /* HELD BACK until there's more footage. Uncomment to put this page live again.
   "testimonial": {
     title: "Testimonial content",
     eyebrow: "Testimonial editing",
@@ -111,6 +114,7 @@ const STYLES = {
       "adetutu-michael-adenuga-testimonial",
     ],
   },
+  */
 
   "2d-animation": {
     title: "2D animation",

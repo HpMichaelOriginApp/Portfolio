@@ -126,6 +126,12 @@ const MORE_WORK = [
     caption: "<b>Lumin Root Revive</b>: UGC product ad — 40s skincare spot, hook to CTA.",
   },
   {
+    videoUrl: "https://pub-ecf6d65a25964c34a5b0f7870ddc40db.r2.dev/Lumin_Skincare_UGC_Ad_9x16_Michael_Adenuga.mp4",
+    category: "UGC",
+    vertical: true,
+    caption: "<b>Lumin Skincare</b>: UGC skincare ad — full routine demo for the Lumin brand.",
+  },
+  {
     videoUrl: "https://pub-ecf6d65a25964c34a5b0f7870ddc40db.r2.dev/Promofy_Seven_Mode_Face_Massager_1080x1920_Michael_Adenuga.mp4",
     category: "UGC",
     vertical: true,
